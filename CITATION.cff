@@ -3,6 +3,18 @@ message: "Please cite the versioned research report when referring to these find
 title: "AgentEd — Agent-Native Level Engineering for Unreal Engine 1"
 type: dataset
 version: "0.1"
+date-released: 2026-11-29
+license: CC-BY-4.0
+keywords:
+  - "AgentEd"
+  - "Unreal Engine 1"
+  - "Jazz Jackrabbit 3D"
+  - "Tactical Ops"
+  - "level design"
+  - "editor automation"
+  - "automated playtesting"
+  - "BSP"
+  - "native readback"
 authors:
   - family-names: Eissens
     given-names: Raynor

@@ -31,3 +31,10 @@ The JSON selections omit launch commands, machine-local paths and, where indicat
 
 The public register paraphrases the observations. Raw Experience Hunter records and their identifiers remain in the private provenance ledger. Human observations with no recorded package hash are attributed to the named scene or mode, rather than to a specific binary.
 
+
+
+## Four-environment plate
+
+The [four-environment plate](evidence/figures/agented-four-environments.png) arranges the four native client captures from this register into a labeled figure. Its SHA-256 and the four source SHA-256 values appear in the manifest.
+
+The original report and supporting documentation are licensed under CC BY 4.0 to the extent Raynor Eissens holds the rights. In-client captures are included to document the experiments. Third-party game characters, interface elements, artwork and marks visible in the captures remain the property of their respective rights holders and are excluded from that license. This independent publication is not endorsed by the game or engine rights holders.

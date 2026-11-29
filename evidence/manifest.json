@@ -265,6 +265,17 @@
       "original_sha256": [
         "a81fcb911b60f20012459e90b5d569170e0113a34bbf4f369859ae732468a45e"
       ]
+    },
+    {
+      "file": "evidence/figures/agented-four-environments.png",
+      "sha256": "4f7a5e5f3bdfd6f1b627258b0905c4a76ea632f14cc072571ee56f270d2442a5",
+      "transformation": "Labeled plate of four original client captures, resized without cropping",
+      "original_sha256": [
+        "252d7f7c7a99d9727b01df15c5323fd4d52ec585eed3a2839f93b77ae1c20c30",
+        "0bd0c2d7cb643e4d649980ceedc613de5f7682a76ee9f012fdafac06a066cd25",
+        "04e55dd31ddc3e588074f542819107bcbf6e9ac6fde73619143383948ecfb375",
+        "6ec73a4d1ccd0293ea1be32f16d198bd8669b4ba776dfc613c4c54858b6ab5fd"
+      ]
     }
   ],
   "retained_artifacts": [
@@ -358,5 +369,6 @@
       "bytes": 2614787,
       "sha256": "d572113cf5adafa60bfc641265c01f094ebb737305b14bb260e0dde875ae4a91"
     }
-  ]
+  ],
+  "published": "2026-11-29"
 }

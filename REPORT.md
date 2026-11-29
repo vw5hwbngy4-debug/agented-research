@@ -1,7 +1,7 @@
 # AgentEd — Agent-Native Level Engineering for Unreal Engine 1
 
 **Raynor Eissens**, initiator and researcher, in collaboration with **OpenAI Codex**  
-**Version 0.1** · Technical breakthrough on **28 November 2026** · Follow-on observations through **29 November 2026**
+**Version 0.1** · Published **29 November 2026** · Technical breakthrough on **28 November 2026** · Follow-on observations through **29 November 2026**
 
 ## Abstract
 
@@ -61,3 +61,10 @@ The [evidence register](EVIDENCE.md) maps claims to observations, selected log l
 
 Raynor Eissens initiated the work, set research and design direction, and supplied the human playtest observations. OpenAI Codex collaborated on implementation, experimental execution, evidence analysis and documentation.
 
+
+
+## Figure and rights
+
+![Four native client views. Aurora courtyard, Aurora glacier, Frostline switchyard, and The Keeper's Flat sitting area.](evidence/figures/agented-four-environments.png)
+
+The original report and supporting documentation are licensed under CC BY 4.0 to the extent Raynor Eissens holds the rights. In-client captures are included to document the experiments. Third-party game characters, interface elements, artwork and marks visible in the captures remain the property of their respective rights holders and are excluded from that license. This independent publication is not endorsed by the game or engine rights holders.

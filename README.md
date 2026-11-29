@@ -1,6 +1,6 @@
 # AgentEd — Agent-Native Level Engineering for Unreal Engine 1
 
-Version **0.1** documents the technical breakthrough of **28 November 2026** and selected follow-on experiments through 29 November. Raynor Eissens initiated and led the research in collaboration with OpenAI Codex.
+Published **29 November 2026**. Version **0.1** documents the technical breakthrough of **28 November 2026** and selected follow-on experiments through 29 November. Raynor Eissens initiated and led the research in collaboration with OpenAI Codex.
 
 AgentEd used native editor technology to build and revise Unreal Engine 1 levels for Jazz Jackrabbit 3D and Tactical Ops. Separate native tools reopened the serialized packages. Client probes exercised geometry, movement and gameplay, and the researcher played selected scenes.
 
@@ -13,3 +13,10 @@ The repository contains the report, selected observations and native screenshots
 ## Citation
 
 Eissens, R. (2026). *AgentEd — Agent-Native Level Engineering for Unreal Engine 1* (Version 0.1). Research report. Version DOI `10.5281/zenodo.24650089`. [Publication page](https://madeby.re/research/agented/).
+
+
+## Rights
+
+The original report and supporting documentation are licensed under CC BY 4.0 to the extent Raynor Eissens holds the rights. In-client captures are included to document the experiments. Third-party game characters, interface elements, artwork and marks visible in the captures remain the property of their respective rights holders and are excluded from that license. This independent publication is not endorsed by the game or engine rights holders.
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
