@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the versioned research report when referring to these findings."
+title: "AgentEd — Agent-Native Level Engineering for Unreal Engine 1"
+type: dataset
+version: "0.1"
+authors:
+  - family-names: Eissens
+    given-names: Raynor
+url: "https://madeby.re/research/agented/"
+preferred-citation:
+  type: report
+  title: "AgentEd — Agent-Native Level Engineering for Unreal Engine 1"
+  authors:
+    - family-names: Eissens
+      given-names: Raynor
+  year: 2026
+  version: "0.1"
+  url: "https://madeby.re/research/agented/"
+  doi: '10.5281/zenodo.24650089'
