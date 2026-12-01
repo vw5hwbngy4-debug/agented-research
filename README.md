@@ -10,6 +10,14 @@ AgentEd used native editor technology to build and revise Unreal Engine 1 levels
 
 The repository contains the report, selected observations and native screenshots. Re-running the original experiments requires the corresponding local game installations and private research implementation.
 
+## Research lineage
+
+SpawnMap.ai, AgentEd and AgentMapFactory are successive stages of Raynor Eissens’s independent research programme in collaboration with OpenAI Codex. The earlier Tactical Ops experiments combined bounded edits with runtime observation. AgentEd added native editor control and independent saved-level readback. AgentMapFactory launched on 1 December 2026 with playable browser demonstrations.
+
+- [Dated research lineage](https://madeby.re/research/agented/#research-lineage) and [full-text library edition](https://madeby.re/research/library/papers/24650089.html)
+- [Native editor report and evidence at tag v0.1](https://github.com/vw5hwbngy4-debug/agented-research/tree/v0.1), [version DOI](https://doi.org/10.5281/zenodo.24650089) and [series DOI](https://doi.org/10.5281/zenodo.24650088)
+- [AgentMapFactory research](https://agentmapfactory.com/research/), [Chinese Artifact Parade](https://agentmapfactory.com/worlds/festival/) and [Jazz400 Christmas Collection](https://agentmapfactory.com/jazz400/)
+
 ## Citation
 
 Eissens, R. (2026). *AgentEd — Agent-Native Level Engineering for Unreal Engine 1* (Version 0.1). Research report. Version DOI `10.5281/zenodo.24650089`. [Publication page](https://madeby.re/research/agented/).
