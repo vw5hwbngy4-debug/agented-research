@@ -1,5 +1,5 @@
 {
-  "release": "metadata-only local candidate",
+  "release": "AgentEd v0.3 public metadata",
   "assets": [
     {
       "id": "agentmarbles-marble-constellation",
@@ -13417,5 +13417,7 @@
       "nativeMapSha256": "f3c5e3346c22ee561db6db0fabc01e3e98e4fe3351f7f07137f93df7bce2e2bd",
       "rights": "Local preservation entry. Distribution clearance not inferred."
     }
-  ]
+  ],
+  "publicationDate": "2026-12-06",
+  "publicationTimezone": "Europe/Amsterdam"
 }

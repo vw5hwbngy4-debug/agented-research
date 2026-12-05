@@ -1,0 +1,30 @@
+{
+  "version": "0.3",
+  "developmentDate": "2026-12-05",
+  "publicationDate": "2026-12-06",
+  "timezone": "Europe/Amsterdam",
+  "researchRepository": {
+    "firstPublicationCommit": "3f2f9d04ef8e86dd92e931514c38b4457cfe91e5",
+    "dateTime": "2026-12-06T00:07:19+01:00"
+  },
+  "agentMapFactory": {
+    "url": "https://agentmapfactory.com/research/paris/",
+    "firstDeploymentVersion": "40e094d7-7fb5-4759-835d-f86255a9eb4b",
+    "deploymentCreated": "2026-12-05T23:11:35.5424Z"
+  },
+  "madeby": {
+    "url": "https://madeby.re/research/agented/v0.3/",
+    "commit": "a3bf12ed83daf6df5c62cc6233d063df662934bc",
+    "publicationWorkflow": "https://github.com/vw5hwbngy4-debug/madeby-re/actions/runs/47581165487"
+  },
+  "unreleased": {
+    "YouTube": "Native montage distribution rights not confirmed.",
+    "Zenodo": "No authenticated publishing flow available; no v0.3 DOI assigned.",
+    "X": "No authenticated publishing flow available."
+  },
+  "earlierDOIs": [
+    "10.5281/zenodo.24650088",
+    "10.5281/zenodo.24650089",
+    "10.5281/zenodo.24721329"
+  ]
+}

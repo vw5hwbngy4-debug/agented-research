@@ -19,6 +19,14 @@ The publication receipt records the verified companion platforms. Earlier DOI re
 
 Run 'python examples/check_pier_comparison.py' from the repository. It validates the comparison's saved-node counts and reports the measured native timing range without treating it as a causal performance estimate. 'python examples/check_pier_comparison.py --help' describes its arguments.
 
+## Public destinations
+
+- [World Engineering Atlas](https://agentmapfactory.com/research/paris/)
+- [Public browser gallery](https://agentmapfactory.com/research/paris/worlds/paris-gallery/)
+- [Madeby.re research article](https://madeby.re/research/agented/v0.3/)
+
+Published 6 December 2026 in Europe/Amsterdam. Research preparation was completed 5 December. Unreleased media and DOI candidates are identified in the publication receipt.
+
 ## Earlier publications
 
 - [Study series DOI](https://doi.org/10.5281/zenodo.24650088)
