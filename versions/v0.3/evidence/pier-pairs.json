@@ -1,0 +1,197 @@
+{
+  "scope": "R138 separate native architecture laboratory",
+  "records": [
+    {
+      "name": "SolidFirstD3D9",
+      "nodes": 2229,
+      "surfaces": 1457,
+      "mapSha256": "1b8bdcf89901418c3c64d1e2b8d30e4796c09e1b880f275f196518f0b89a1c81",
+      "renderer": "D3D9Drv.D3D9RenderDevice",
+      "sourceHash": "b84bde1d42e1695a16dbbe8c703f8261cd57a44b26d405904a6ce3261696557a",
+      "phases": [
+        {
+          "median_ms": 1.8,
+          "p95_ms": 2.549,
+          "p99_ms": 2.948,
+          "frames": 808
+        },
+        {
+          "median_ms": 1.797,
+          "p95_ms": 2.494,
+          "p99_ms": 2.705,
+          "frames": 818
+        },
+        {
+          "median_ms": 1.756,
+          "p95_ms": 2.405,
+          "p99_ms": 2.656,
+          "frames": 842
+        },
+        {
+          "median_ms": 1.781,
+          "p95_ms": 2.348,
+          "p99_ms": 2.55,
+          "frames": 841
+        },
+        {
+          "median_ms": 1.784,
+          "p95_ms": 2.551,
+          "p99_ms": 2.898,
+          "frames": 822
+        }
+      ],
+      "aggregate": {
+        "frames": 4131,
+        "median_ms": 1.783,
+        "p95_ms": 2.473,
+        "p99_ms": 2.793,
+        "max_ms": 7.933,
+        "median_fps": 560.9
+      }
+    },
+    {
+      "name": "SolidLastD3D9",
+      "nodes": 2229,
+      "surfaces": 1457,
+      "mapSha256": "1b8bdcf89901418c3c64d1e2b8d30e4796c09e1b880f275f196518f0b89a1c81",
+      "renderer": "D3D9Drv.D3D9RenderDevice",
+      "sourceHash": "27cc9274924d504acd3546a7f2ed9b46d40da335fc963759f06209a4a8ae7745",
+      "phases": [
+        {
+          "median_ms": 1.994,
+          "p95_ms": 3.753,
+          "p99_ms": 5.774,
+          "frames": 682
+        },
+        {
+          "median_ms": 2.353,
+          "p95_ms": 4.02,
+          "p99_ms": 4.775,
+          "frames": 599
+        },
+        {
+          "median_ms": 2.192,
+          "p95_ms": 3.544,
+          "p99_ms": 4.902,
+          "frames": 649
+        },
+        {
+          "median_ms": 2.015,
+          "p95_ms": 3.136,
+          "p99_ms": 3.667,
+          "frames": 718
+        },
+        {
+          "median_ms": 3.896,
+          "p95_ms": 6.132,
+          "p99_ms": 7.542,
+          "frames": 386
+        }
+      ],
+      "aggregate": {
+        "frames": 3034,
+        "median_ms": 2.224,
+        "p95_ms": 4.553,
+        "p99_ms": 5.966,
+        "max_ms": 9.231,
+        "median_fps": 449.5
+      }
+    },
+    {
+      "name": "SemiD3D9",
+      "nodes": 1465,
+      "surfaces": 1457,
+      "mapSha256": "1f4ecea5d8e068c3217d489de94cd0ce38b4f79b82fb3d20308e2a91484d4209",
+      "renderer": "D3D9Drv.D3D9RenderDevice",
+      "sourceHash": "91256d40912dedb4ac1f6eee52eedc0f570634c6550a2fa6bd81365ff9d47294",
+      "phases": [
+        {
+          "median_ms": 1.61,
+          "p95_ms": 3.572,
+          "p99_ms": 5.45,
+          "frames": 819
+        },
+        {
+          "median_ms": 1.578,
+          "p95_ms": 2.166,
+          "p99_ms": 2.655,
+          "frames": 950
+        },
+        {
+          "median_ms": 1.361,
+          "p95_ms": 2.009,
+          "p99_ms": 2.348,
+          "frames": 1067
+        },
+        {
+          "median_ms": 1.305,
+          "p95_ms": 1.785,
+          "p99_ms": 2.076,
+          "frames": 1126
+        },
+        {
+          "median_ms": 1.359,
+          "p95_ms": 1.958,
+          "p99_ms": 2.261,
+          "frames": 1072
+        }
+      ],
+      "aggregate": {
+        "frames": 5034,
+        "median_ms": 1.41,
+        "p95_ms": 2.187,
+        "p99_ms": 3.519,
+        "max_ms": 8.601,
+        "median_fps": 709.2
+      }
+    },
+    {
+      "name": "MultiD3D9",
+      "nodes": 2229,
+      "surfaces": 1457,
+      "mapSha256": "5ed489cd4dd9d9b732fa69b8f5bff3559ef6aa892c9f580270672ce30948371f",
+      "renderer": "D3D9Drv.D3D9RenderDevice",
+      "sourceHash": "23c32d52e5539e6ede853feeb4e0c615a0b58fa13545a570fbb8f9ac6ffe7818",
+      "phases": [
+        {
+          "median_ms": 1.944,
+          "p95_ms": 2.836,
+          "p99_ms": 3.096,
+          "frames": 753
+        },
+        {
+          "median_ms": 1.777,
+          "p95_ms": 2.49,
+          "p99_ms": 2.755,
+          "frames": 830
+        },
+        {
+          "median_ms": 1.744,
+          "p95_ms": 2.398,
+          "p99_ms": 2.705,
+          "frames": 848
+        },
+        {
+          "median_ms": 1.794,
+          "p95_ms": 2.505,
+          "p99_ms": 3.038,
+          "frames": 816
+        },
+        {
+          "median_ms": 1.942,
+          "p95_ms": 2.821,
+          "p99_ms": 3.244,
+          "frames": 759
+        }
+      ],
+      "aggregate": {
+        "frames": 4006,
+        "median_ms": 1.836,
+        "p95_ms": 2.625,
+        "p99_ms": 3.015,
+        "max_ms": 4.366,
+        "median_fps": 544.7
+      }
+    }
+  ]
+}

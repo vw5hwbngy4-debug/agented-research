@@ -1,0 +1,103 @@
+{
+  "renderer": "OpenGLDrv.OpenGLRenderDevice",
+  "map_sha256": "851e2f32aa3272e25cc0fd0436362dea6e2f01dfb8338cb744bc01d7259bb395",
+  "depth_bits": [
+    16
+  ],
+  "wall_seconds": 30.05,
+  "normal_exit": true,
+  "critical": [],
+  "warnings": [
+    "Warning: FIREWALL: Freed XP.SP2 Firewall Object",
+    "Warning: Failed to load \"Texture None.1\": Can't resolve package name..",
+    "Warning: Failed to load \"Texture None.1T_0\": Can't resolve package name..",
+    "Warning: Failed to load \"Texture None.None1\": Can't resolve package name..",
+    "Warning: Failed to load \"Texture None.None1None\": Can't resolve package name..",
+    "Warning: Failed to load NULL: Can't resolve package name..",
+    "Warning: MAX_POINTS changed: 128000 -> 365907. Caused by points count: 357907"
+  ],
+  "peak_workingset_mib": 611.3,
+  "peak_private_mib": 818.5,
+  "phases": [
+    {
+      "phase": 0,
+      "case": "Paris",
+      "frames": 107,
+      "median_ms": 14.268,
+      "p95_ms": 17.539,
+      "p99_ms": 18.249,
+      "max_ms": 18.367,
+      "median_fps": 70.1
+    },
+    {
+      "phase": 1,
+      "case": "Paris",
+      "frames": 24,
+      "median_ms": 64.457,
+      "p95_ms": 84.217,
+      "p99_ms": 85.748,
+      "max_ms": 85.748,
+      "median_fps": 15.5
+    },
+    {
+      "phase": 2,
+      "case": "Paris",
+      "frames": 33,
+      "median_ms": 47.443,
+      "p95_ms": 53.532,
+      "p99_ms": 57.21,
+      "max_ms": 57.21,
+      "median_fps": 21.1
+    },
+    {
+      "phase": 3,
+      "case": "Paris",
+      "frames": 65,
+      "median_ms": 23.662,
+      "p95_ms": 28.89,
+      "p99_ms": 30.596,
+      "max_ms": 31.137,
+      "median_fps": 42.3
+    },
+    {
+      "phase": 4,
+      "case": "Paris",
+      "frames": 76,
+      "median_ms": 20.413,
+      "p95_ms": 22.037,
+      "p99_ms": 22.305,
+      "max_ms": 23.047,
+      "median_fps": 49.0
+    },
+    {
+      "phase": 5,
+      "case": "Paris",
+      "frames": 35,
+      "median_ms": 45.833,
+      "p95_ms": 49.799,
+      "p99_ms": 52.159,
+      "max_ms": 52.159,
+      "median_fps": 21.8
+    },
+    {
+      "phase": 6,
+      "case": "Paris",
+      "frames": 36,
+      "median_ms": 43.251,
+      "p95_ms": 47.504,
+      "p99_ms": 52.07,
+      "max_ms": 52.07,
+      "median_fps": 23.1
+    },
+    {
+      "phase": 7,
+      "case": "Paris",
+      "frames": 36,
+      "median_ms": 43.546,
+      "p95_ms": 48.094,
+      "p99_ms": 50.418,
+      "max_ms": 50.418,
+      "median_fps": 23.0
+    }
+  ]
+}

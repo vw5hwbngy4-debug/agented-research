@@ -1,0 +1,20 @@
+{
+  "renderer": "D3D9Drv.D3D9RenderDevice",
+  "map_sha256": "975f2adf4ea5fce10d8ef4227faddcaa4c81f4d90ae4f1cb6b05add24fe759df",
+  "depth_bits": [
+    24
+  ],
+  "wall_seconds": 394.08,
+  "normal_exit": true,
+  "critical": [],
+  "warnings": [
+    "Warning: FIREWALL: Freed XP.SP2 Firewall Object",
+    "Warning: Failed to load \"Texture None.1\": Can't resolve package name..",
+    "Warning: Failed to load \"Texture None.1T_0\": Can't resolve package name..",
+    "Warning: Failed to load \"Texture None.None1\": Can't resolve package name..",
+    "Warning: Failed to load \"Texture None.None1None\": Can't resolve package name..",
+    "Warning: Failed to load NULL: Can't resolve package name.."
+  ],
+  "peak_workingset_mib": 97.2,
+  "peak_private_mib": 142.5
+}

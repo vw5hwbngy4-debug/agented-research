@@ -1,0 +1,2262 @@
+{
+  "version": "0.3",
+  "url": "https://agentmapfactory.com/research/paris/",
+  "records": [
+    {
+      "id": "tower-structure",
+      "category": "Architecture",
+      "revision": "R94",
+      "title": "A metric Eiffel Tower in Unreal Engine 1",
+      "initiative": "Owner and Codex",
+      "state": "native-measured",
+      "finding": "R94 recovers a 125 × 125 metre footprint. Three platform widths agree to within one centimetre. The biggest floor-level discrepancy is 0.73 m at the second platform. Native lattice uses 21 principal bays compared with 29 numbered historical panels.",
+      "limits": "Survey agreement at measured anchors leaves simplified lattice, summit outline and visitor additions.",
+      "assets": [
+        "eiffel-tower-first-stage",
+        "eiffel-tower-second-stage",
+        "eiffel-tower-summit-stage"
+      ],
+      "related": [
+        "atlas-plate-survey",
+        "metric-readback"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "eiffel-atlas-audit/Atlas-audit-R94.md",
+          "role": "retained local evidence",
+          "sha256": "6e14b8d76b7f7bf9479e3483b9d66767ac3a837bbc8a657a5b0a2e3674bf09b2"
+        },
+        {
+          "label": "eiffel-atlas-audit/Vloerpeilen.csv",
+          "role": "retained local evidence",
+          "sha256": "43808df380e71d90e8218fc82958aba45229c3b118d3ebfb60932ffc632b62f2"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/tower-structure/",
+      "references": [
+        "https://commons.wikimedia.org/wiki/Category:Eiffel_Tower_plans"
+      ],
+      "nativeVisualEvidence": {
+        "role": "Historical/reference comparison or contact sheet",
+        "sourceSha256": "7cf2446aea0bbc9feb3bbd26ee00ebd023b9c7145e54d70b5ca86567ab6d47b9",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "atlas-plate-survey",
+      "category": "Architecture",
+      "revision": "R94",
+      "title": "Fifty-three plates and coarse-to-fine reference analysis",
+      "initiative": "Owner supplied archive; Codex audited",
+      "state": "documented",
+      "finding": "Five retained contact sheets index 53 locally held scans of the 1900 atlas. Targeted elevation, floor-plan and stair crops guide measurements across historical and present-day layers.",
+      "limits": "A historic engraving gives a design reference whose reuse credit is checked at item level.",
+      "assets": [
+        "paris-historic-tower-metric-audit"
+      ],
+      "related": [
+        "tower-structure",
+        "metric-readback"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "eiffel-atlas-audit/Atlas-audit-R94.md",
+          "role": "retained local evidence",
+          "sha256": "6e14b8d76b7f7bf9479e3483b9d66767ac3a837bbc8a657a5b0a2e3674bf09b2"
+        },
+        {
+          "label": "eiffel-atlas-audit/index.py",
+          "role": "retained local evidence",
+          "sha256": "03841f9428fbdee16dae15259fbc946805a5e4d54e027ee1e59b3050cb202cae"
+        },
+        {
+          "label": "eiffel-atlas-audit/crops.py",
+          "role": "retained local evidence",
+          "sha256": "00bc7102b58a090e5c44fc973ffbce5a8bb90b5c7f74b3ed4d9460920558d137"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/atlas-plate-survey/",
+      "references": [
+        "https://commons.wikimedia.org/wiki/Category:Eiffel_Tower_plans"
+      ],
+      "nativeVisualEvidence": {
+        "role": "Historical/reference comparison or contact sheet",
+        "sourceSha256": "a416c5d9e4c1122c744d48d8a4f4cff81e4478e3eb9303fe2c6964b622648826",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "metric-readback",
+      "category": "Engine engineering",
+      "revision": "R94",
+      "title": "A shared metric datum and native readback",
+      "initiative": "Codex",
+      "state": "native-measured",
+      "finding": "Align historical measuring points and native geometry in a single datum. Read floor levels and spans back from the saved model. Validate walking paths separately with a native pawn.",
+      "limits": "Unit conversion and tolerances must be checked for another map.",
+      "assets": [
+        "paris-historic-tower-metric-audit"
+      ],
+      "related": [
+        "atlas-plate-survey"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "eiffel-atlas-audit/R94-meetdata.json",
+          "role": "retained local evidence",
+          "sha256": "81458f47fa70431d101b9dc6828e516f7e9e97825b718fcc4d9fd4ceda9c4d52"
+        },
+        {
+          "label": "eiffel-atlas-audit/read_r94.py",
+          "role": "retained local evidence",
+          "sha256": "4387581644614224dfb78389e722049bbf346d3b1741347d43e307e8c62c7fc4"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/metric-readback/",
+      "references": [
+        "https://commons.wikimedia.org/wiki/Category:Eiffel_Tower_plans"
+      ],
+      "nativeVisualEvidence": {
+        "role": "Historical/reference comparison or contact sheet",
+        "sourceSha256": "7cf2446aea0bbc9feb3bbd26ee00ebd023b9c7145e54d70b5ca86567ab6d47b9",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "historic-lifts",
+      "category": "Architecture",
+      "revision": "R94",
+      "title": "Historical lift routes and a playable summit connection",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "The atlas records the historical mid-transfer Édoux configuration. The recreation uses a single continuous top lift. Three native lifts completed ascent and descent checks including boarding and exit.",
+      "limits": "This represents a modern play route with historical references.",
+      "assets": [
+        "eiffel-bovenlift-portaal-r78"
+      ],
+      "related": [
+        "tower-structure",
+        "stair-landings"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "eiffel-atlas-audit/Atlas-audit-R94.md",
+          "role": "retained local evidence",
+          "sha256": "6e14b8d76b7f7bf9479e3483b9d66767ac3a837bbc8a657a5b0a2e3674bf09b2"
+        },
+        {
+          "label": "test_atlas_r94_lift.py",
+          "role": "retained local evidence",
+          "sha256": "de7d08d67964b4f57059e25ffedc36aba380adf463c546c2d3f5d2043c611365"
+        }
+      ],
+      "engineContribution": "Native brush movers and scripted verification. The mover route is a local adaptation.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/historic-lifts/",
+      "references": [
+        "https://www.toureiffel.paris/en/the-monument/lifts"
+      ],
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "865c07ef270c8b42db66e166f4f2377e12af36d89ac1baa40dcd82672df5a7c8",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "stair-landings",
+      "category": "Architecture",
+      "revision": "R94–R121",
+      "title": "Stair flights, turning landings and handrails",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "The lower historic flight is 1.00 m wide in the survey and the measured R94 recreation gives 1.66 m gross. Four flight and landing samples passed in both directions. Later feedback led to a rail detail pass.",
+      "limits": "Four sampled routes do not establish completeness of all stairs.",
+      "assets": [
+        "eiffel-stair-rail-r121"
+      ],
+      "related": [
+        "historic-lifts",
+        "actor-scale"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "eiffel-atlas-audit/Atlas-audit-R94.md",
+          "role": "retained local evidence",
+          "sha256": "6e14b8d76b7f7bf9479e3483b9d66767ac3a837bbc8a657a5b0a2e3674bf09b2"
+        },
+        {
+          "label": "build_r121_stair_rails.py",
+          "role": "retained local evidence",
+          "sha256": "563cda5de28bc8495260c0e8a92db5364d0062117d0cb43fc2d1ff1bd307d2a2"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/stair-landings/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "865c07ef270c8b42db66e166f4f2377e12af36d89ac1baa40dcd82672df5a7c8",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "actor-scale",
+      "category": "Architecture",
+      "revision": "R95–R124",
+      "title": "A façade is not a room",
+      "initiative": "Owner identified missing room; Codex developed access",
+      "state": "native-tested",
+      "finding": "The visually successful Jules Verne exterior did not prove internal space. Subsequent work supplied reception, thresholds and interior movement. The real high-level restaurant and the ground reception are different spatial programmes.",
+      "limits": "The creative interior is not a survey of the real restaurant.",
+      "assets": [
+        "eiffel-jules-verne-accueil-r95",
+        "eiffel-jules-verne-zuidpijler-r88"
+      ],
+      "related": [
+        "jules-entry",
+        "ferrie-layout"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "build_r95_lobby.py",
+          "role": "retained local evidence",
+          "sha256": "b10dc943d0d7fcdb2c73d4fa0a187e5bba0b61bcda651a226c54868ac99f30bb"
+        },
+        {
+          "label": "paris-rush-r130/Inventaris-09-interieurs.md",
+          "role": "retained local evidence",
+          "sha256": "106d115b5deeb1e4a1705f46a09ee48ab4d5ee34be8124298d514545b734a7c0"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/actor-scale/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "395310ad5b2f1e6ca6a80d615c1e0151e9bd67108436874edd7f204e80b2c288",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "jules-entry",
+      "category": "Organic geometry",
+      "revision": "R88–R102",
+      "title": "A diagonal entrance fitted to a tower leg",
+      "initiative": "Owner",
+      "state": "native-observed",
+      "finding": "The local entry combines organic footing geometry, angled stair and threshold, awning, planting and human-scale detailing. Entrance and room were treated as separate acceptance checks.",
+      "limits": "Creative reconstruction based on references.",
+      "assets": [
+        "eiffel-jules-verne-zuidpijler-r88",
+        "eiffel-jules-verne-canopy-r99"
+      ],
+      "related": [
+        "actor-scale",
+        "jules-lift"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "build_r88_jules.py",
+          "role": "retained local evidence",
+          "sha256": "6a2dbc777a614776fee2088cce1bbe90063772a743e59fca35ac26786504cac6"
+        },
+        {
+          "label": "build_r95_lobby.py",
+          "role": "retained local evidence",
+          "sha256": "b10dc943d0d7fcdb2c73d4fa0a187e5bba0b61bcda651a226c54868ac99f30bb"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/jules-entry/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "79e3cdf8a325efb6d30f3f7e6d9560d5cc1a8b54b389a8b288a45243d4c1f056",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "jules-lift",
+      "category": "Recreation",
+      "revision": "R96–R137",
+      "title": "Lift calls, doors and automatic departure",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "The successful elevator provides feedback for calling, entering, door closure, travel and exit. R137 completed a normal automatic trip in both directions.",
+      "limits": "The complete filmed R137 ride remains unverified. A prior recording-loaded attempt stopped at RIDER_LOST.",
+      "assets": [
+        "eiffel-automatic-door-and-frame-r102",
+        "eiffel-jules-sliding-lift-door-r101"
+      ],
+      "related": [
+        "lift-floor-overlap",
+        "lift-visual-gap"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "LiftStableR137/Result.txt",
+          "role": "retained local evidence",
+          "sha256": "49e10692954b131e2ae499a77e117338db7a7b546b550e950985bfa8dfc71e28"
+        },
+        {
+          "label": "RideCandidate/Result.txt",
+          "role": "retained local evidence",
+          "sha256": "efa343e5e82d5b9360409ef8d9f9f16a24e37c356dca5f57bebb25ed280d39ce"
+        },
+        {
+          "label": "build_r102_final.py",
+          "role": "retained local evidence",
+          "sha256": "fba7f653736b624844a571e3e0a8a820bdcffa84618a831dbb5d5374343c1cbe"
+        }
+      ],
+      "engineContribution": "Native mover and event primitives with project-specific call, door and departure semantics.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/jules-lift/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "7f4cb746768ea963135bc421d0ae998dda472a148a61fd2c9df81847dc3a378e",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "ferrie-layout",
+      "category": "Architecture",
+      "revision": "R117–R124",
+      "title": "A mirrored shop and a left-side public entry",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "A controlled R124 native walkthrough passed the new threshold, gallery, both sides of the counter and rear route. The former opening blocked as expected. The tested UNR was bound to a SHA-256.",
+      "limits": "Visitor test in neutral base mode with the scenario inactive.",
+      "assets": [
+        "eiffel-ferrie-pavilion",
+        "paris-restored-ferrie-visitor-layout"
+      ],
+      "related": [
+        "actor-scale",
+        "gallery-interiors"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r124/bezoekersproef-07a/Testlog-07A.md",
+          "role": "retained local evidence",
+          "sha256": "e189d31a20253939cabeae85154afd020707cdae7d9d37895eb42ab93c572ec3"
+        },
+        {
+          "label": "verify_r117_scope.py",
+          "role": "retained local evidence",
+          "sha256": "da5d35241a65fb65e4eb6fc99e2a1436f299337a34df6961088c0de502a5570f"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/ferrie-layout/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "3abc18b26a4fe2538504b02410b92aad666bc616b8cbec5030aca814a7aead56",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "gallery-interiors",
+      "category": "Architecture",
+      "revision": "R130",
+      "title": "Public rooms as a visitor continuity check",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "R130 distinguishes the Brasserie, champagne bar, salons, shops and toilets. Native room inventory and route evidence bind visitor checks to an exact map.",
+      "limits": "Measurements concern selected public routes.",
+      "assets": [
+        "eiffel-madame-brasserie-public-room-r30"
+      ],
+      "related": [
+        "ferrie-layout",
+        "paper-cut-art"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r130/Inventaris-09-interieurs.md",
+          "role": "retained local evidence",
+          "sha256": "106d115b5deeb1e4a1705f46a09ee48ab4d5ee34be8124298d514545b734a7c0"
+        },
+        {
+          "label": "paris-rush-r130/Testlog-R130.md",
+          "role": "retained local evidence",
+          "sha256": "e1cfa18888d7038f7cec1efa64c8de2a6208f1918e22d97e8bdb68ddae6b8022"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/gallery-interiors/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "965dacc08fd0488c2411577ea603f1fda53415c5f9df7600b23ffd49c2a597a4",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "palais-chaillot",
+      "category": "Architecture",
+      "revision": "R44–R89",
+      "title": "Palais de Chaillot and coherent flanks",
+      "initiative": "Owner and Codex",
+      "state": "native-observed",
+      "finding": "Curved façades, pavilion heads, retained circulation, terrace walls and one deliberately distinct garden endpoint create a continuous district.",
+      "limits": "The elevations and garden endpoint are reconstructed representations.",
+      "assets": [
+        "chaillot-art-deco-facade",
+        "eiffel-chaillot-zitbank-r77",
+        "eiffel-chaillot-west-kalksteen-r83"
+      ],
+      "related": [
+        "world-edge",
+        "warsaw-fountain"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "test_r77_garden.py",
+          "role": "retained local evidence",
+          "sha256": "53bca042b64d148ac2d971a31cda1205c108b672d900010edf6281bf43e2fa25"
+        },
+        {
+          "label": "test_r83_chaillot_west.py",
+          "role": "retained local evidence",
+          "sha256": "02e9612100182e8d8a3475c11984da9220a7330374533fbc6a047cee1967ade9"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/palais-chaillot/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "a4342a0869e7ddc075c712a5c2463b7b5c7958cab9c51676fa8e406d8c9ab0b4",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "champ-de-mars",
+      "category": "Organic geometry",
+      "revision": "R26–R84",
+      "title": "A park composed as routes, planting and pause points",
+      "initiative": "Owner and Codex",
+      "state": "native-observed",
+      "finding": "Surveyed tree locations, canopy groups, verge treatments, bench alignments and textured transitions form a visitor approach. Later work preserved the tower view when detailing a park edge and resting point.",
+      "limits": "Individual tree locations may be packed into one engine mesh cell.",
+      "assets": [
+        "champ-de-mars-native-planting-r26",
+        "eiffel-champ-entree-parterre-r80",
+        "eiffel-champ-bank-plantenbak-r84"
+      ],
+      "related": [
+        "tree-cells",
+        "world-edge"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "build_r80_park.py",
+          "role": "retained local evidence",
+          "sha256": "e8b3d1ec85d6635e831c50d270768a8883c68a52e15c48fadf908962065ecc66"
+        },
+        {
+          "label": "build_r84_parkbank.py",
+          "role": "retained local evidence",
+          "sha256": "cfacf81bf8559f02f011e63ac549dda07df6816b646b1a127043687e4a1b569f"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/champ-de-mars/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "f007dd5e381838cc3b7f3f4e772124cbb4670662e1f22203c8309dd7ef2e96c0",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "world-edge",
+      "category": "Architecture",
+      "revision": "R50–R94",
+      "title": "A skyline and a finite playable footprint",
+      "initiative": "Owner",
+      "state": "native-observed",
+      "finding": "Layered city views, roofs, planting and set boundaries maintain a wider-world impression. A tall green face proved to be a misleading material cue, prompting a stone-wall treatment.",
+      "limits": "Some distant massing remains deliberately simplified. Final top-view paving artifacts persist.",
+      "assets": [
+        "paris-skyline-panorama",
+        "eiffel-buitenwijken-tuinranden-r90"
+      ],
+      "related": [
+        "roofs",
+        "skybox",
+        "paving-artifact"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r93/Testlog-R93.md",
+          "role": "retained local evidence",
+          "sha256": "a546b1bcf5af1f6878aefb7400b16292018d6b57f47bb44e64a2ae4232d8a4c6"
+        },
+        {
+          "label": "paris-rush-r94/Testlog-R94.md",
+          "role": "retained local evidence",
+          "sha256": "a9dd6bcd180d93d1bc2b2f50e61d7d1fc130694eb525603484bc67ce52973957"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/world-edge/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "97b15ad3dddd2e9fb3517d587dfcd117757c2232c7578f0e5f28330c843a9424",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "roofs",
+      "category": "Architecture",
+      "revision": "R93",
+      "title": "Parisian roof families",
+      "initiative": "Owner and Codex",
+      "state": "native-observed",
+      "finding": "The roof source pack separates near landmark treatments and simpler distant massing. Roof families were compared with whole-map views at height.",
+      "limits": "A roof typology treatment is not a parcel-by-parcel city reconstruction.",
+      "assets": [
+        "eiffel-paris-roof-families-r93"
+      ],
+      "related": [
+        "world-edge"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r93/Testlog-R93.md",
+          "role": "retained local evidence",
+          "sha256": "a546b1bcf5af1f6878aefb7400b16292018d6b57f47bb44e64a2ae4232d8a4c6"
+        },
+        {
+          "label": "paris-rush-r93/eiffel-paris-roof-families-r93.json",
+          "role": "retained local evidence",
+          "sha256": "085017d8edc4856986ffbcf0e1a3171e6abf185229f41dd9801bdeec6a3d11fa"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/roofs/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "7a4e70fc01dc1f576834168569ae5713c5c4eb5fc580b80b92fd473bf63ea1d5",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "skybox",
+      "category": "Art",
+      "revision": "R93",
+      "title": "A calmer Paris sky and skyline",
+      "initiative": "Owner and Codex",
+      "state": "native-observed",
+      "finding": "The day-sky build uses static atmosphere and native sky framing to support distant reading from street and tower.",
+      "limits": "Earlier cube outlines were observed. This record establishes the authored sky and its observed imagery.",
+      "assets": [
+        "eiffel-paris-day-sky-r93"
+      ],
+      "related": [
+        "world-edge"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r93/Testlog-R93.md",
+          "role": "retained local evidence",
+          "sha256": "a546b1bcf5af1f6878aefb7400b16292018d6b57f47bb44e64a2ae4232d8a4c6"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/skybox/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "4ad0fcfe64625f77f5bf644cf94991acdd6f3f2c996d67cfb542e3ab1ff02611",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "bridge-underpass",
+      "category": "Architecture",
+      "revision": "R66–R71",
+      "title": "The inhabited strip under Pont d’Iéna",
+      "initiative": "Owner sketched placement; Codex implemented",
+      "state": "native-observed",
+      "finding": "A descending route and an under-bridge platform use the existing arches and façade. Playtest feedback detected a rail extending too far into the lower path.",
+      "limits": "Several landings were revised. Water and collision behaviour belong to their exact revisions.",
+      "assets": [
+        "paris-iena-bridge-underpass",
+        "eiffel-iena-five-span"
+      ],
+      "related": [
+        "seine-swim"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r66/R66-Brugkamer.md",
+          "role": "retained local evidence",
+          "sha256": "1be8d74049859124cf563567a5d68bc54b521c3a4093a1409a89fff7da88450c"
+        },
+        {
+          "label": "paris-rush-r66/Asset-herkomst.txt",
+          "role": "retained local evidence",
+          "sha256": "087fc495728defd5022fab11f87e410aa1fed1a3cd2cb603b475ae813e904d4b"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/bridge-underpass/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "83ec8f02588b757e298528b38714a571d341b98f67e6ac4874a1f5b4767fc069",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "seine-swim",
+      "category": "Recreation",
+      "revision": "R68–R93",
+      "title": "From a visible sheet to a swimmable Seine",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "Native water-zone work separated surface appearance, volume, depth and dry-bank approach. The later matte treatment reduced saturation under the skyline.",
+      "limits": "R137 retained fine seams in some river segments. Browser projection omits swimming.",
+      "assets": [
+        "paris-seine-water"
+      ],
+      "related": [
+        "bridge-underpass",
+        "warsaw-fountain"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "build_r69_water_final.py",
+          "role": "retained local evidence",
+          "sha256": "7928134c6235597671cc3654f28d876e7000c1924a8d8ad301598ee79736152c"
+        },
+        {
+          "label": "test_r93_water.py",
+          "role": "retained local evidence",
+          "sha256": "0158eed089165f20c536a1bc37594e9fcfe959a8aaeaadcdbce0356aba9534ec"
+        },
+        {
+          "label": "paris-rush-r93/Testlog-R93.md",
+          "role": "retained local evidence",
+          "sha256": "a546b1bcf5af1f6878aefb7400b16292018d6b57f47bb44e64a2ae4232d8a4c6"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/seine-swim/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "3b0822236458a77a194d66e8d1db5aa52f7f329ceb4eb5bab6509acab0316c15",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "warsaw-fountain",
+      "category": "Art",
+      "revision": "Chaillot-004–R86",
+      "title": "The Warsaw Fountain and its visitor edge",
+      "initiative": "Owner and Codex",
+      "state": "native-observed",
+      "finding": "Native fountain imagery, the historic early motion capture and later basin edge trials document the water composition and pedestrian views.",
+      "limits": "Appearance and zone behaviour are different claims. Early clip shows its named revision.",
+      "assets": [
+        "paris-trocadero-fountain-basin"
+      ],
+      "related": [
+        "palais-chaillot",
+        "seine-swim"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "verify_r86_bassin_oost.py",
+          "role": "retained local evidence",
+          "sha256": "61e8c2b17808f7390360fb98cfd53c1820e9b46f29d9077425b7950890c03f17"
+        },
+        {
+          "label": "paris-rush-r86/R86-testlog.txt",
+          "role": "retained local evidence",
+          "sha256": "e85fe27c50ed7706da04ae319d8de34936f4fef41db11fc4c05308e8b1e51c94"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/warsaw-fountain/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "a4342a0869e7ddc075c712a5c2463b7b5c7958cab9c51676fa8e406d8c9ab0b4",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "wallace-fountain",
+      "category": "Art",
+      "revision": "R42",
+      "title": "A Wallace fountain with animated water detail",
+      "initiative": "Codex",
+      "state": "native-observed",
+      "finding": "Original vertex models depict cast-iron caryatids and canopy, with water thread and ripple sequences.",
+      "limits": "No independent transfer result for this object.",
+      "assets": [
+        "eiffel-wallace-fountain-r42"
+      ],
+      "related": [
+        "street-furniture"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "eiffel-wallace-fountain-r42",
+          "role": "retained local evidence",
+          "sha256": "f70f542e08af896e7716ab2441d408e69583dfaf4fdea6ed218586cb2692cd2c"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/wallace-fountain/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "609725278629d9c102d591dab07c213d19dc2a3e678f432bd9ca283c74ae4ca8",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "street-furniture",
+      "category": "Art",
+      "revision": "R28–R43",
+      "title": "Street scale through benches, bins, bicycles and a Morris column",
+      "initiative": "Owner and Codex",
+      "state": "native-observed",
+      "finding": "The preserved family includes setback-aware benches and bins, city bicycle, lantern, wayfinding and a Morris column.",
+      "limits": "Stock textures or packages require their own rights review and adaptation to the next scene.",
+      "assets": [
+        "eiffel-morris-column-r43",
+        "eiffel-visitor-wayfinding-r38"
+      ],
+      "related": [
+        "bicycle-rhythm",
+        "flowerbeds"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "champ-de-mars-path-bench-and-bin-r28",
+          "role": "retained local evidence",
+          "sha256": "af35dce44c50a5243900f6b1eaaed9aa00de3b11baf59363cfb2f5a422206334"
+        },
+        {
+          "label": "eiffel-trocadero-city-bicycle-r40",
+          "role": "retained local evidence",
+          "sha256": "59c6020897943643b808afbf3122b87e8ee596f1b96f8eacbf79df102a4b0ba7"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/street-furniture/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "0f3c2aa62840a9672095a7568a075528dbe41d540d30362691a9aa005d13b5a6",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "tree-cells",
+      "category": "Organic geometry",
+      "revision": "R25–R94",
+      "title": "Individual tree placements and baked vegetation cells",
+      "initiative": "Owner and Codex",
+      "state": "documented",
+      "finding": "The underlying source retains survey identifiers, positions, types and canopy decisions. The preservation pass indexed 259 tree placements. A cell can batch more than one individual tree.",
+      "limits": "An independently authored root mesh was not located. Tree-pit and bark evidence is distinct.",
+      "assets": [
+        "champ-de-mars-native-planting-r26",
+        "chaillot-garden-trees"
+      ],
+      "related": [
+        "champ-de-mars",
+        "flowerbeds",
+        "asset-preservation"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "champ-de-mars-native-planting-r26",
+          "role": "retained local evidence",
+          "sha256": "2845e68e91cb21aa691b397ebec258b2f5584f66b9f8be4ddcd84a09fe0e9576"
+        },
+        {
+          "label": "chaillot-garden-trees",
+          "role": "retained local evidence",
+          "sha256": "410c8406bb6788f0e0aa9d221aa868b1dd5fd324c484d19ac12f40afbd65ca1e"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/tree-cells/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "f007dd5e381838cc3b7f3f4e772124cbb4670662e1f22203c8309dd7ef2e96c0",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "flowerbeds",
+      "category": "Organic geometry",
+      "revision": "R71–R109",
+      "title": "Segmented beds, heather, Lonicera and hydrangeas",
+      "initiative": "Owner specified plants; Codex authored kit",
+      "state": "native-observed",
+      "finding": "The R71 kit includes a copper tree, heather, Lonicera and three hydrangea colours. Later assemblies use segmental beds and stone planter edges.",
+      "limits": "Some earlier overlapping surfaces flashed. The preservation record does not certify every plant placement.",
+      "assets": [
+        "eiffel-paris-plantvakken-r71",
+        "paris-constellation-parterre"
+      ],
+      "related": [
+        "tree-cells",
+        "garden-overlap",
+        "marble-constellation"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "eiffel-paris-plantvakken-r71",
+          "role": "retained local evidence",
+          "sha256": "6e8122dda4881cdeea83c6f210e3ac5deb6f622f9f402b1791d2b1f807332e31"
+        },
+        {
+          "label": "paris-constellation-parterre",
+          "role": "retained local evidence",
+          "sha256": "e9fa22a5d660879de7348eb56eacf2a9b618af9ee810ee7c71e49ba42608b78e"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/flowerbeds/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "c682cf5f6b7e113f563ed698d8dc5d1ef69f8baef8a18fdec17a359c096107f7",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "construction-scene",
+      "category": "Art",
+      "revision": "R113",
+      "title": "A construction site on its day off",
+      "initiative": "Owner",
+      "state": "native-tested",
+      "finding": "The scene contains a tracked excavator and arm, cabin, blue portable toilet, tape and work surface. Eye-height and elevated views plus walks around the outside established its placement.",
+      "limits": "No distinct Paris worker model or separate high-visibility vest was established. The site is intentionally static.",
+      "assets": [
+        "trocadero-chantier-au-repos",
+        "paris-excavator",
+        "paris-portable-toilet"
+      ],
+      "related": [
+        "world-edge",
+        "food-market"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r113/Testnotitie.md",
+          "role": "retained local evidence",
+          "sha256": "c21f179f7b89d0ae85a2f69c2bd1df25fe58571ce39e6cb90882770423133dc7"
+        },
+        {
+          "label": "paris-rush-r113/Asset-Bouwplaats.json",
+          "role": "retained local evidence",
+          "sha256": "115c1431050ae19658818156a89ddf2ee06ef658fb9fbfb2783dc14e4655cb82"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/construction-scene/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "73d3f8d3c728743c00a65a50fa18b56fbb4b308d2ed93c33391f6e1fbff2adde",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "food-market",
+      "category": "Art",
+      "revision": "R114",
+      "title": "A community food distribution market",
+      "initiative": "Owner",
+      "state": "native-tested",
+      "finding": "Truck, canopies, distribution tables, food crates and bags were built as a street set. Native route checks passed both directions and the truck blocked the negative control. A neutral source variant preserves geometry with generic signage.",
+      "limits": "The branded Feeding America scene is retained locally. Brand and photography rights are pending separate review.",
+      "assets": [
+        "paris-community-distribution-market",
+        "paris-feeding-america-local-scenography"
+      ],
+      "related": [
+        "construction-scene"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r114/Testnotitie.md",
+          "role": "retained local evidence",
+          "sha256": "71a95c85edd62749400df2e123f90a00273dc317c8a2ce5f071a348f1585d0e0"
+        },
+        {
+          "label": "paris-rush-r114/market-asset.json",
+          "role": "retained local evidence",
+          "sha256": "44dc339b2268612795fae13b4a1d93244451ce488f2eef3b8ac8c3ba92d8cc45"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/food-market/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "c4714ab0afbec87d2ff6b645c758d806b96c03bcc6b90946f1df337a9fb419f2",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "bicycle-rhythm",
+      "category": "Recreation",
+      "revision": "R111–R112",
+      "title": "A rhythm of lanterns and parked bicycles along a riding route",
+      "initiative": "Owner",
+      "state": "native-observed",
+      "finding": "After a bicycle mesh renderer crash the documented successor used a bounded single-material triangle budget per bicycle component. Parking pockets and repeat lamps structure the sightline.",
+      "limits": "This is a constraint of the repaired asset workflow. It is not a general UE1 maximum.",
+      "assets": [
+        "trocadero-fietsritme-r112"
+      ],
+      "related": [
+        "scooter-runtime",
+        "street-furniture"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r112/Testnotitie.md",
+          "role": "retained local evidence",
+          "sha256": "745d36d89418ed9630112b64b021e9cb94ab2db1210e2b6a697d584213026d74"
+        },
+        {
+          "label": "build_r112_fietsritme.py",
+          "role": "retained local evidence",
+          "sha256": "31c3a74782ad1578c2b8a575615c858ed829ef6c858035ed8913ecfd82584ba1"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/bicycle-rhythm/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "2a7943d0fe7587e96058400c4666984b9bd67b1b36e7f3cfe6a32069c71ee5a8",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "scooter-runtime",
+      "category": "Recreation",
+      "revision": "R58–R92",
+      "title": "Electric scooters as park-scale traversal",
+      "initiative": "Owner",
+      "state": "native-tested",
+      "finding": "Native prototype work established mounting and forward motion, then adapted pickup, reverse behaviour, bot movement and terrain seams over multiple revisions. Exact controls depend on revision.",
+      "limits": "No blanket claim of route coverage or online multiplayer performance.",
+      "assets": [
+        "paris-electric-step"
+      ],
+      "related": [
+        "terrain-grade",
+        "jonas-rental",
+        "step-course"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "test_r58_step_final.py",
+          "role": "retained local evidence",
+          "sha256": "0749e173ba442f0731020811d17bbcea60c88eb327704b6ab4556b1d38569276"
+        },
+        {
+          "label": "paris-rush-r92/Testlog-R92.md",
+          "role": "retained local evidence",
+          "sha256": "021b06590c1b064dd0caa858b34e8b762ecaa615823a29fe24ae592e95131ee5"
+        }
+      ],
+      "engineContribution": "Project-specific movement and scooter art implemented using native actors and UnrealScript.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/scooter-runtime/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "8684c26c02df1fc998c5cfe5463b23bee1b93c0402e8c7ad73546ce98e2e8547",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "terrain-grade",
+      "category": "Recreation",
+      "revision": "R60–R71",
+      "title": "A scooter changes the definition of a usable seam",
+      "initiative": "Owner playtests",
+      "state": "native-tested",
+      "finding": "Repeated stuck seams prompted measured gradient, curb, support and reverse tests. The slope work became a reusable native configuration within the Paris traversal setup.",
+      "limits": "The tests validate sampled transitions. No general jump or arbitrary ramp capability is inferred.",
+      "assets": [
+        "paris-electric-step",
+        "paris-street-materials"
+      ],
+      "related": [
+        "scooter-runtime",
+        "step-course"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "test_r67_final_junction.py",
+          "role": "retained local evidence",
+          "sha256": "049efeffe8de022939b790ff2001ac7ec8cdb81a925a1b88d7f2fa9c22bfd731"
+        },
+        {
+          "label": "test_r67_release_reverse.py",
+          "role": "retained local evidence",
+          "sha256": "057323ac0f0fe0a745aba7451ce76f577a6177df7424c9d6e2feea0c2e04fb08"
+        },
+        {
+          "label": "test_r64_grass.py",
+          "role": "retained local evidence",
+          "sha256": "f235ea15dc0cfa60e5bd14387a20aab2f2d4da857f75992e9e9cb33311d42e90"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/terrain-grade/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "f007dd5e381838cc3b7f3f4e772124cbb4670662e1f22203c8309dd7ef2e96c0",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "jonas-rental",
+      "category": "Recreation",
+      "revision": "R73–R81",
+      "title": "JONAS Scooter Rental and the whale identity",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "The kiosk combines a whale motif, German signage, bays and an accessible threshold. Later rounds checked the walk from the street and added bilingual visitor guidance.",
+      "limits": "A proven kiosk walk does not establish a general autonomous rental loop.",
+      "assets": [
+        "eiffel-paris-jonas-r74",
+        "eiffel-jonas-bezoekerspaneel-r81",
+        "paris-jonas-rack"
+      ],
+      "related": [
+        "scooter-runtime",
+        "visitor-evidence"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "test_r74_jonas_ride.py",
+          "role": "retained local evidence",
+          "sha256": "1af3b73d72ba211b213ca2645740eadb425ba29c9d2bb7ab3d18156c3a8d5b01"
+        },
+        {
+          "label": "test_r76_edge.py",
+          "role": "retained local evidence",
+          "sha256": "490309cea1d6933726456610acc98dadfc71e0dfbdf0695beae5edf04bd31a6f"
+        },
+        {
+          "label": "test_r81_kiosk_final.py",
+          "role": "retained local evidence",
+          "sha256": "d8805e5f7f470021d4a41ac31ba03b4628dd567cbec65fe8e11718da0e76e917"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/jonas-rental/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "a9294b5ed4a1a583fb506b2fa03b90fd15eec1dd8aab81450222b1a06bf56ca8",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "step-course",
+      "category": "Recreation",
+      "revision": "R110",
+      "title": "A scooter course engineered for the available controls",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "Two low-gradient lines, a turnaround and marble benches were fitted to measured ride behaviour. AgentDrawings art occupies walls and slope side panels.",
+      "limits": "The course does not establish unsupported stunts or mechanics.",
+      "assets": [
+        "paris-agentdrawings-stepbaan",
+        "paris-marble-bench"
+      ],
+      "related": [
+        "terrain-grade",
+        "agentdrawings-panels"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r110/Testnotitie.md",
+          "role": "retained local evidence",
+          "sha256": "ecec395b98e6009dd5eae73419f65eb07b656bde49280b10e46d69f8c9532086"
+        },
+        {
+          "label": "paris-rush-r110/Asset-Stepbaan.json",
+          "role": "retained local evidence",
+          "sha256": "b84b6600d6fc9b8b3fb819ebab21184c1b35e15c648ff8916848b4d565e0a910"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/step-course/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "a3cdc7b120118309cade08f0ccca34739524ac88bddf4bce4482a4269a4a8955",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "fixed-viewers",
+      "category": "Recreation",
+      "revision": "R127–R129",
+      "title": "Four public panoramic viewers",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "Native binoculars supplied a base camera interaction. The Paris extension fixed a lens position, placed four directions, and tested a broader 180-degree horizontal arc and return to normal view.",
+      "limits": "Bindings and clearance are host-specific. There is no independent cross-map interaction validation.",
+      "assets": [
+        "eiffel-trocadero-viewer"
+      ],
+      "related": [
+        "virtual-tourism",
+        "stock-adapters"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r129/asset.json",
+          "role": "retained local evidence",
+          "sha256": "bb7a7ba4772ad0989b784538aa08c4b4c9dcadf73a38a21057cee7277ec89d06"
+        },
+        {
+          "label": "paris-rush-r129/native-180-herproef/Result.txt",
+          "role": "retained local evidence",
+          "sha256": "7793a1c952d79d80b328b7a1ba18ef85991459b667a64449646830d49bb3c030"
+        }
+      ],
+      "engineContribution": "Stock binocular interaction concept with adapted lens, controls and placed visitor stations.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/fixed-viewers/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "7ace4f3792165279295bd8e6757e9b8247a1d9d8567b0816f6dce1feb72ee77c",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "virtual-tourism",
+      "category": "Recreation",
+      "revision": "R74–R135",
+      "title": "Tourism as a playable test programme",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "Visitor tests addressed thresholds, furniture, route direction, camera interaction, viewing terraces, signage, and native sound. Staged projects retained an exact source identity so successful experiments could later be compared.",
+      "limits": "No audience study, publication build certification, or proof of every path.",
+      "assets": [
+        "eiffel-tweede-platform-panorama-r85"
+      ],
+      "related": [
+        "visitor-evidence",
+        "fixed-viewers",
+        "audio-zones"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r130/Inventaris-09-interieurs.md",
+          "role": "retained local evidence",
+          "sha256": "106d115b5deeb1e4a1705f46a09ee48ab4d5ee34be8124298d514545b734a7c0"
+        },
+        {
+          "label": "paris-rush-r130/bezoekersproef-10/Testlog-10.md",
+          "role": "retained local evidence",
+          "sha256": "d249f8b1e9015da31bd3499987dbde4a2a8cb8da3c48ff869e481b7de6d1d218"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/virtual-tourism/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "7ace4f3792165279295bd8e6757e9b8247a1d9d8567b0816f6dce1feb72ee77c",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "anamorphic-mosaics",
+      "category": "Art",
+      "revision": "R103–R106",
+      "title": "Anamorphic pavement as viewpoint-dependent geometry",
+      "initiative": "Owner and Codex",
+      "state": "native-observed",
+      "finding": "Separate angle and height captures establish the difference between the readable view and distorted floor plan. The native source preserves placement and textures.",
+      "limits": "A historical implementation is not proof of an exact optical match from arbitrary cameras. Public imagery rights, including portraits, require review.",
+      "assets": [
+        "paris-anamorphic-pavement-mosaics",
+        "paris-plaza-mosaic-series",
+        "paris-anamorphic-clock"
+      ],
+      "related": [
+        "world-edge"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r103/Asset-Mosaiques.json",
+          "role": "retained local evidence",
+          "sha256": "18175ff39496628f0d389e57c634e8130b6078f8d841eb3bdda89e3baa1c2c6d"
+        },
+        {
+          "label": "paris-rush-r106/Asset-Mosaiques.json",
+          "role": "retained local evidence",
+          "sha256": "04a07283b3bb2930e9e3337a48509f4863da2e79decebf6c41ba9a275acdd9bf"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/anamorphic-mosaics/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "86eb51072a32693f54679ad6d95cf35ddeb67840f212cb5e4cef9a55ea30c466",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "marble-constellation",
+      "category": "Art",
+      "revision": "R107–R109",
+      "title": "The Marble Constellation",
+      "initiative": "Owner and Codex with AgentMarbles contributors",
+      "state": "native-observed",
+      "finding": "Five shader designs were baked for native spherical UVs. Metal links, plinth, plaque and three garden sectors form the assembly. The intake records individual names, contributors and source hashes.",
+      "limits": "The native bake stands in for original shaders. Cross-project publication rights remain item-specific.",
+      "assets": [
+        "agentmarbles-marble-constellation",
+        "paris-constellation-parterre"
+      ],
+      "related": [
+        "flowerbeds",
+        "asset-preservation"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r107/Asset-Monument.json",
+          "role": "retained local evidence",
+          "sha256": "b2c9eedc274891a407ecfba193e7d4b3f5031b9d4ce23117f9d14a2cf6d0eedd"
+        },
+        {
+          "label": "paris-rush-r107/constellation-intake/herkomst.json",
+          "role": "retained local evidence",
+          "sha256": "4d0997ae171261934ecfebab8b213dce29a1a0552fad501f69f10fe56f506b86"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/marble-constellation/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "f8ee2d2c8d46859b17626d6d0420a7d8c4660b764bd51bbcdc73fa0646f4c9da",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "agentdrawings-panels",
+      "category": "Art",
+      "revision": "R110",
+      "title": "AgentDrawings panels integrated into an engineered route",
+      "initiative": "Owner and Codex",
+      "state": "native-observed",
+      "finding": "Eight selected original panels are traceable to two episodes and their recorded source hashes. Original imagery and applied panels are distinguishable in the preservation records.",
+      "limits": "Release of individual source images and derivatives needs rights review.",
+      "assets": [
+        "paris-agentdrawings-stepbaan",
+        "paris-agentdrawings-panels"
+      ],
+      "related": [
+        "step-course",
+        "asset-preservation"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r110/stepbaan-intake/bronvermelding.json",
+          "role": "retained local evidence",
+          "sha256": "2fc9220ea8839843267d2eb695520f2a87c400256ca06b8ae2fada8d8d857175"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/agentdrawings-panels/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "fac7291786504729fe81b0dd3578a1a9cce4b98d7bc5da8a527c659bd277472f",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "paper-cut-art",
+      "category": "Art",
+      "revision": "R130",
+      "title": "Matisse-inspired original cut-paper clusters",
+      "initiative": "Owner",
+      "state": "native-tested",
+      "finding": "Two original generated sheets supplied eighteen new paper-cut compositions. A three-work Ferrié group has independently verified native placement and rendering.",
+      "limits": "Only the sampled group passed independent transfer.",
+      "assets": [
+        "eiffel-tower-interior-art-artferrie"
+      ],
+      "related": [
+        "gallery-interiors",
+        "cross-map-reuse"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r130/Bronnen-kunst.md",
+          "role": "retained local evidence",
+          "sha256": "4bb6f41a9fa3d5d3f59d35443b1fd3baa54131a84b42e817d6b76e40d2a73399"
+        },
+        {
+          "label": "eiffel-tower-interior-art-artferrie",
+          "role": "retained local evidence",
+          "sha256": "ba18421caca950ae91a00e74043209fb38f9cbab5cf2a0b6b9780960477ea780"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/paper-cut-art/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "3abc18b26a4fe2538504b02410b92aad666bc616b8cbec5030aca814a7aead56",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "galle-libellule",
+      "category": "Art",
+      "revision": "R130",
+      "title": "A Gallé-inspired dragonfly lamp",
+      "initiative": "Owner identified Émile Gallé; Codex authored model",
+      "state": "native-tested",
+      "finding": "Original geometry and paint treatment translate the dragonfly motif into a native textured object. The three-prop transfer fixture reproduced the model under D3D9 and OpenGL.",
+      "limits": "The separately placed scene light and support furniture are outside the transfer proof.",
+      "assets": [
+        "eiffel-tower-interior-art-artlibellule"
+      ],
+      "related": [
+        "gallery-interiors",
+        "cross-map-reuse"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r130/Bronnen-kunst.md",
+          "role": "retained local evidence",
+          "sha256": "4bb6f41a9fa3d5d3f59d35443b1fd3baa54131a84b42e817d6b76e40d2a73399"
+        },
+        {
+          "label": "eiffel-tower-interior-art-artlibellule",
+          "role": "retained local evidence",
+          "sha256": "ba41bbc388cfa7c6d04ed706f4919c104bd8cfb269f0883769b1c845d54ebb54"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/galle-libellule/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "0422852271175148ea49bf34adb3d798ea29affac97f1deee12cdc2e10d2f0a3",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "croissant-canvas",
+      "category": "Art",
+      "revision": "R130",
+      "title": "The croissant canvas at the lift reception",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "An original painting, indexed texture and UE1 mesh were assembled for reception. The mesh and image recompiled in a neutral gallery fixture under two native renderers.",
+      "limits": "A different wall needs its own height and clearance check.",
+      "assets": [
+        "eiffel-tower-interior-art-artcroissant"
+      ],
+      "related": [
+        "gallery-interiors",
+        "cross-map-reuse"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r130/Bronnen-kunst.md",
+          "role": "retained local evidence",
+          "sha256": "4bb6f41a9fa3d5d3f59d35443b1fd3baa54131a84b42e817d6b76e40d2a73399"
+        },
+        {
+          "label": "eiffel-tower-interior-art-artcroissant",
+          "role": "retained local evidence",
+          "sha256": "d4138441a0548bff1ac452345e0f59ceb7a2a1088075edbf41ea349172c5a408"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/croissant-canvas/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "d180bd8f1fdbcf4d5cb39cb9b315057af26e177ee722af72ba6078f4f71b0bf3",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "missing-lavalamps",
+      "category": "Art",
+      "revision": "Preservation audit",
+      "title": "Lava lamps and undocumented object requests",
+      "initiative": "Owner",
+      "state": "unlocated",
+      "finding": "The prior preservation survey found the Libellule lamp and its glass-like wrap. It did not establish a separate Paris lava-lamp asset.",
+      "limits": "Coverage gap. No substitute image or demonstration is claimed.",
+      "assets": [],
+      "related": [
+        "galle-libellule"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "gaps.json",
+          "role": "retained local evidence",
+          "sha256": "9631e8b3a9ba9922809af2aa103eeb31db215d21990e035bfe25023acafa383f"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/missing-lavalamps/"
+    },
+    {
+      "id": "footstep-materials",
+      "category": "Sound",
+      "revision": "R135",
+      "title": "Material-dependent footsteps",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "The visitor branch used native surfaces and audible transitions with recorded audio. Material and sound checks use the saved R135 candidate.",
+      "limits": "Native sound capture is evidence for the sampled route and profile.",
+      "assets": [],
+      "related": [
+        "audio-zones",
+        "native-metadata"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r130/bezoekersproef-10/Testlog-10.md",
+          "role": "retained local evidence",
+          "sha256": "d249f8b1e9015da31bd3499987dbde4a2a8cb8da3c48ff869e481b7de6d1d218"
+        },
+        {
+          "label": "paris-rush-r130/bezoekersproef-10/Native-audio-meting.csv",
+          "role": "retained local evidence",
+          "sha256": "a1785706aba6ba45842881db8913f49e14e2cc26a3e2e777c546252871bf8bfb"
+        }
+      ],
+      "engineContribution": "Stock footstep recordings selected by project-specific native audio logic.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/footstep-materials/"
+    },
+    {
+      "id": "audio-zones",
+      "category": "Sound",
+      "revision": "R135",
+      "title": "Local ambience and lift feedback",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "The local audio round inventoried existing feedback before adding local ambience; the evidence includes recorded ambience and walking transitions.",
+      "limits": "The WebGL specimen has no sound-parity claim.",
+      "assets": [],
+      "related": [
+        "footstep-materials",
+        "virtual-tourism"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r130/bezoekersproef-10/Testlog-10.md",
+          "role": "retained local evidence",
+          "sha256": "d249f8b1e9015da31bd3499987dbde4a2a8cb8da3c48ff869e481b7de6d1d218"
+        }
+      ],
+      "engineContribution": "Original procedural ambience played by the native audio system.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/audio-zones/"
+    },
+    {
+      "id": "native-metadata",
+      "category": "Engine engineering",
+      "revision": "R135–R136",
+      "title": "Native catalogue and four scenario pictures",
+      "initiative": "Owner and Codex",
+      "state": "native-tested",
+      "finding": "The visitor candidate covered title, description, credits and native preview. Scenario-picture work used the native UI and separate saves from the R135 evidence.",
+      "limits": "Screenshots do not establish gameplay behaviour.",
+      "assets": [],
+      "related": [
+        "footstep-materials",
+        "visitor-evidence"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r136/Testlog.md",
+          "role": "retained local evidence",
+          "sha256": "92031d0bceba2e1ede9a82f9eebed2ce008c3cc164a6cad8067607c31f6dffa2"
+        },
+        {
+          "label": "paris-rush-r130/bezoekersproef-10/Testlog-10.md",
+          "role": "retained local evidence",
+          "sha256": "d249f8b1e9015da31bd3499987dbde4a2a8cb8da3c48ff869e481b7de6d1d218"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/native-metadata/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "e16463922a7b1dcbc03021db85e2bfab564a91f8c24a28f7486792e707060750",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "native-editor",
+      "category": "Engine engineering",
+      "revision": "AgentEd v0.1–Paris",
+      "title": "Repeatable native editor operations",
+      "initiative": "Codex",
+      "state": "native-tested",
+      "finding": "The lineage includes opening and saving native UNRs, editor rebuilds, typed brush and material operations, and independent reopen/readback. Paris extends the same workflow to a large cumulative set of architectural passes.",
+      "limits": "Separate evidence is required for runtime play, BSP continuity and render behaviour.",
+      "assets": [],
+      "related": [
+        "metric-readback",
+        "visitor-evidence"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "Geometry/R137GeometryHost.cpp",
+          "role": "retained local evidence",
+          "sha256": "38010bf2dea6c90192bf0f2a4e8e4dd634c7c9152628e8a90f54351845ff6e7b"
+        },
+        {
+          "label": "paris-rush-r136/R136ScenarioPicturesHost.cpp",
+          "role": "retained local evidence",
+          "sha256": "6baae4c54a2cfea6540fce28631b0db8a5e27832ac0c4d6481a697ce27de6393"
+        }
+      ],
+      "engineContribution": "Stock editor rebuild and save operations driven by project-specific orchestration and independent readback.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/native-editor/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "cf59b0f628b541a1629fcca38587edebdf281eba5052ee8880f6df718b200489",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "stock-adapters",
+      "category": "Engine engineering",
+      "revision": "R127–R134",
+      "title": "Stock engine behaviours as a starting point",
+      "initiative": "Owner and Codex",
+      "state": "documented",
+      "finding": "The fixed panoramas reuse a native binoculars concept with local extensions. The older fictional drone camera experiment considered the stock Redeemer viewpoint mechanic. The historical design decision and its qualification are retained at this level.",
+      "limits": "Drone mechanics, targeting instructions and executable implementation files are outside this research release candidate.",
+      "assets": [],
+      "related": [
+        "fixed-viewers",
+        "orchestration-boundaries"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r129/asset.json",
+          "role": "retained local evidence",
+          "sha256": "bb7a7ba4772ad0989b784538aa08c4b4c9dcadf73a38a21057cee7277ec89d06"
+        }
+      ],
+      "engineContribution": "Stock viewpoints are historical inspirations. Project adaptation and safety decisions are documented at a high level.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/stock-adapters/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "7ace4f3792165279295bd8e6757e9b8247a1d9d8567b0816f6dce1feb72ee77c",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "visitor-evidence",
+      "category": "Engine engineering",
+      "revision": "R74–R135",
+      "title": "Visitor validation by exact revision and route",
+      "initiative": "Owner, Codex and Dot coordination",
+      "state": "native-tested",
+      "finding": "The practice paired screenshots and movement in both directions, checked actual collision and used map hashes to reuse evidence only at a matching revision. Negative controls protect interpretation.",
+      "limits": "Representative direction and complete coverage are different confidence levels.",
+      "assets": [],
+      "related": [
+        "ferrie-layout",
+        "native-editor",
+        "delegated-orchestration"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "paris-rush-r124/bezoekersproef-07a/Testlog-07A.md",
+          "role": "retained local evidence",
+          "sha256": "e189d31a20253939cabeae85154afd020707cdae7d9d37895eb42ab93c572ec3"
+        },
+        {
+          "label": "paris-rush-r130/Inventaris-09-interieurs.md",
+          "role": "retained local evidence",
+          "sha256": "106d115b5deeb1e4a1705f46a09ee48ab4d5ee34be8124298d514545b734a7c0"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/visitor-evidence/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "4110b4e24609351c1b27a2eaf1265fef0a2e0329768fbe15a5bb6ef306a01477",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "lift-floor-overlap",
+      "category": "Engine engineering",
+      "revision": "R137",
+      "title": "The removed restaurant lift overlay",
+      "initiative": "Owner reported flicker; Codex isolated geometry",
+      "state": "native-measured",
+      "finding": "The R136 USE plate overlapped the cabin over 914.5 UU² with 1.596 UU vertical clearance. R137 removes the obsolete nonblocking plate. The remaining cabin floor and controller stay present.",
+      "limits": "The named overlap is removed. Remaining motion-dependent flicker still needs end-to-end live evidence.",
+      "assets": [],
+      "related": [
+        "jules-lift",
+        "lift-visual-gap"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "Geometry/Overlap-mover-check.txt",
+          "role": "retained local evidence",
+          "sha256": "9980a7607569a10b29a838e0a394b72a83b14707241087d6c38438494f00b6ce"
+        },
+        {
+          "label": "Technisch-testlog.md",
+          "role": "retained local evidence",
+          "sha256": "3eefcaeed8df5d94429a86fccc6bfd8c7f6aca1356f21ff06c902982e4073f37"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/lift-floor-overlap/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "7f4cb746768ea963135bc421d0ae998dda472a148a61fd2c9df81847dc3a378e",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "lift-visual-gap",
+      "category": "Engine engineering",
+      "revision": "R137–R138",
+      "title": "A successful lift trip and an open visual check",
+      "initiative": "Codex",
+      "state": "mixed",
+      "finding": "The R137 ride using normal movement passed both directions with boarding and exit. A capture-loaded attempt stopped with RIDER_LOST. A reception still from R138 cannot answer the missing motion question.",
+      "limits": "No full visual ascent clearance is claimed.",
+      "assets": [],
+      "related": [
+        "jules-lift",
+        "lift-floor-overlap"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "LiftStableR137/Result.txt",
+          "role": "retained local evidence",
+          "sha256": "49e10692954b131e2ae499a77e117338db7a7b546b550e950985bfa8dfc71e28"
+        },
+        {
+          "label": "RideCandidate/Result.txt",
+          "role": "retained local evidence",
+          "sha256": "efa343e5e82d5b9360409ef8d9f9f16a24e37c356dca5f57bebb25ed280d39ce"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/lift-visual-gap/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "7f4cb746768ea963135bc421d0ae998dda472a148a61fd2c9df81847dc3a378e",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "garden-overlap",
+      "category": "Engine engineering",
+      "revision": "R137",
+      "title": "Six garden faces suppressed from rendering",
+      "initiative": "Owner reported grass flicker; Codex measured overlap",
+      "state": "native-measured",
+      "finding": "Six almost covered garden floor fragments sat 1 UU below TapisVert3. Their face rendering was removed while retained BSP nodes and other parts of their brushes stayed in place.",
+      "limits": "This resolves the named fragments. Other long-range grass artifacts remain unproven.",
+      "assets": [],
+      "related": [
+        "flowerbeds",
+        "paving-artifact"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "Technisch-testlog.md",
+          "role": "retained local evidence",
+          "sha256": "3eefcaeed8df5d94429a86fccc6bfd8c7f6aca1356f21ff06c902982e4073f37"
+        },
+        {
+          "label": "Geometry/Overlap-result.txt",
+          "role": "retained local evidence",
+          "sha256": "5177b1ada3de363e62dec604f90aad919df5ef75be7abee62194dccd6b3ad769"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/garden-overlap/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "0c6804da7857b3045f3116c6244ea1d1d23cc4665a426f22f818d33c6017aeeb",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "paving-artifact",
+      "category": "Engine engineering",
+      "revision": "R137–R138",
+      "title": "Remaining striping on the west esplanade",
+      "initiative": "Owner reported high-view glitch; Codex reproduced it",
+      "state": "native-measured",
+      "finding": "West paving still stripes in D3D9 and OpenGL at matched views, more visibly in OpenGL. The saved geometry shows near overlays at 0, 4.22 and 8.10 UU across sampled plaza rays. Hiding two actors changed status without reliable surface isolation.",
+      "limits": "The observations do not establish one renderer setting or one offending face as the complete cause.",
+      "assets": [],
+      "related": [
+        "rejected-paving",
+        "renderer-depth"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "Geometry/Visible-Attribution.txt",
+          "role": "retained local evidence",
+          "sha256": "c3c1a606b087b9dd17a0b6a260f22b2ef24f1fd9280fd61c19ed52379420250e"
+        },
+        {
+          "label": "Analyse/Laagisolatie-pixels.json",
+          "role": "retained local evidence",
+          "sha256": "96f6c5c8de349c2043eda24ba151321c4125ca22e015cca9d022d7469a9d9bc0"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/paving-artifact/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "772d06a2033abe118731456770c0c6c8c38aee27401496f42b4326dec940a798",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "rejected-paving",
+      "category": "Engine engineering",
+      "revision": "R138–R139 map candidates",
+      "title": "Two rejected pavement corrections",
+      "initiative": "Codex",
+      "state": "negative",
+      "finding": "One trimmed map introduced openings. A second left discontinuous material patches. Both were kept as experiments and excluded from the play build.",
+      "limits": "These map candidates are distinct from the separate R138 rendering laboratory.",
+      "assets": [],
+      "related": [
+        "paving-artifact",
+        "revision-integrity"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "Technisch-testlog.md",
+          "role": "retained local evidence",
+          "sha256": "3eefcaeed8df5d94429a86fccc6bfd8c7f6aca1356f21ff06c902982e4073f37"
+        },
+        {
+          "label": "R138D3D9/Metrics.json",
+          "role": "retained local evidence",
+          "sha256": "838714b065083462c8330413adfff1ae7a4870fa4ac12a310fe636ddca808852"
+        },
+        {
+          "label": "R139D3D9/Metrics.json",
+          "role": "retained local evidence",
+          "sha256": "3918e367c47140927f25a655bc44c8d2f2b6f9ebd1a5343b4e8688157f50b086"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/rejected-paving/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "0c6804da7857b3045f3116c6244ea1d1d23cc4665a426f22f818d33c6017aeeb",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "renderer-depth",
+      "category": "Engine engineering",
+      "revision": "R138 laboratory",
+      "title": "Depth, order and BSP as separate rendering questions",
+      "initiative": "Codex",
+      "state": "native-measured",
+      "finding": "Matched specimens varied gap, camera distance, renderer, D3D9 near range and CSG. Reversing brush insertion order changed the winning colour without reproducing the Paris striping. The measured buffers were D3D9 24-bit and OpenGL 16-bit.",
+      "limits": "Different renderer paths are confounded. The order result is a fixture finding, not a threshold for Paris.",
+      "assets": [],
+      "related": [
+        "paving-artifact",
+        "bsp-piers"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "Analyse/Diepte-pixels.csv",
+          "role": "retained local evidence",
+          "sha256": "17529a961c6d63a3ca82a5b631b6a595e1c8e92e5230f5bc35b8967af035839c"
+        },
+        {
+          "label": "Analyse/D3D9-projectiebron.txt",
+          "role": "retained local evidence",
+          "sha256": "a90e3b5f296777edaa6b8f2c891975d6a572ff0ab6f504b04d6ed2015d6a2abe"
+        }
+      ],
+      "engineContribution": "Existing native D3D9 and OpenGL devices tested with original controlled geometry.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/renderer-depth/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "8554ea470f68ab6387ef95598b0f2b942e3761a35eae8ffdaa10bb3ee30e2c69",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "bsp-piers",
+      "category": "Engine engineering",
+      "revision": "R138 laboratory",
+      "title": "Solid and semisolid versions of 288 identical piers",
+      "initiative": "Codex",
+      "state": "native-measured",
+      "finding": "Semisolid construction reduced saved nodes from 2,229 to 1,465 while keeping 1,457 surfaces. D3D9 p50 was 1.410 ms versus 1.783 and 2.224 ms in two solid runs.",
+      "limits": "The solid A/A drift is large enough that an exact speedup or a map-wide benefit cannot be assigned.",
+      "assets": [],
+      "related": [
+        "material-switches",
+        "runtime-performance"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "Builds/fixtures.json",
+          "role": "retained local evidence",
+          "sha256": "63ae87deac06c45db378ec15aed2744b5a3320d54b816a281a62a5fdb92db8e0"
+        },
+        {
+          "label": "Analyse/Frametime-overzicht.csv",
+          "role": "retained local evidence",
+          "sha256": "d550116fc9a9cf6dc1d5b419dc603fd2a7bda4fd93f2b0e8d4d3e186afd837ba"
+        }
+      ],
+      "engineContribution": "Stock solid and semisolid brush behaviour measured by an original purpose-built fixture.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/bsp-piers/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "cf59b0f628b541a1629fcca38587edebdf281eba5052ee8880f6df718b200489",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "material-switches",
+      "category": "Engine engineering",
+      "revision": "R138 laboratory",
+      "title": "Eight materials in the same BSP fixture",
+      "initiative": "Codex",
+      "state": "negative",
+      "finding": "Eight materials yielded 1.836 ms p50, within the envelope of the two one-material repeats.",
+      "limits": "This experiment found no separable cost in its conditions.",
+      "assets": [],
+      "related": [
+        "bsp-piers",
+        "scene-loads"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "Runs/MultiD3D9/Metrics.json",
+          "role": "retained local evidence",
+          "sha256": "23c32d52e5539e6ede853feeb4e0c615a0b58fa13545a570fbb8f9ac6ffe7818"
+        },
+        {
+          "label": "Runs/SolidFirstD3D9/Metrics.json",
+          "role": "retained local evidence",
+          "sha256": "b84bde1d42e1695a16dbbe8c703f8261cd57a44b26d405904a6ce3261696557a"
+        },
+        {
+          "label": "Runs/SolidLastD3D9/Metrics.json",
+          "role": "retained local evidence",
+          "sha256": "27cc9274924d504acd3546a7f2ed9b46d40da335fc963759f06209a4a8ae7745"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/material-switches/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "cf59b0f628b541a1629fcca38587edebdf281eba5052ee8880f6df718b200489",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "scene-loads",
+      "category": "Engine engineering",
+      "revision": "R138 laboratory",
+      "title": "Meshes, plants, blending, lights and a static sky contribution",
+      "initiative": "Codex",
+      "state": "native-measured",
+      "finding": "Visible bench and tree groups and twenty active dynamic lights increased native tick times in the fixture. The tested glass group and small sky show no separate significant cost in this comparison. The first mesh trial failed to load actors and was retained as rejected.",
+      "limits": "Native tick time approximates frame time. No exact GPU timing or additive city-wide cost is available.",
+      "assets": [],
+      "related": [
+        "material-switches",
+        "runtime-performance"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "Runs/LitD3D9/Metrics.json",
+          "role": "retained local evidence",
+          "sha256": "01be41c97ff1ab3c161205bdbd3247ed7046edfeb95dcb0f06895b3bf38ebf35"
+        },
+        {
+          "label": "Runs/LitOpenGL/Metrics.json",
+          "role": "retained local evidence",
+          "sha256": "7d9ba3b0803165ca9a26c03e8ec18356bb75a624cae214deeb5f5c382de0bca6"
+        },
+        {
+          "label": "Runs/SmokeBench/Metrics.json",
+          "role": "retained local evidence",
+          "sha256": "17117dc432d98e914bb94580b2ea61a12dba6dd42c151efa20ff409f458b0093"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/scene-loads/",
+      "nativeVisualEvidence": {
+        "role": "Rendering study visual evidence",
+        "sourceSha256": "c8a7c76f047494df48c5a4a4e382c50b91be53765cffa1e18efd6574bd5f8d2e",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "runtime-performance",
+      "category": "Engine engineering",
+      "revision": "R137–R138",
+      "title": "Native street, interior and summit frametimes",
+      "initiative": "Codex",
+      "state": "native-measured",
+      "finding": "In the neutral D3D9 R137 run, p50 was 14.986 ms at reception, 69.545 ms on the central avenue and 55.015 ms looking toward Champ-de-Mars from the top. Earlier R136/R137 play-profile numbers are retained with their settings and confounds.",
+      "limits": "No cross-hardware benchmark or claim that all performance limits are removed.",
+      "assets": [],
+      "related": [
+        "scene-loads",
+        "stability-soak"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "Runs/ParisD3D9/Metrics.json",
+          "role": "retained local evidence",
+          "sha256": "c6f0255233c0918dab228130d0dc7c2672c36e02dc11ee6efe70c1bb2eca3189"
+        },
+        {
+          "label": "Runs/ParisOpenGL/Metrics.json",
+          "role": "retained local evidence",
+          "sha256": "f873223aa595903175c1c5cae097eae4f221bd8ffe18d098c5d8fdd592dc3b46"
+        },
+        {
+          "label": "Technisch-testlog.md",
+          "role": "retained local evidence",
+          "sha256": "3eefcaeed8df5d94429a86fccc6bfd8c7f6aca1356f21ff06c902982e4073f37"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/runtime-performance/",
+      "nativeVisualEvidence": {
+        "role": "Rendering study visual evidence",
+        "sourceSha256": "4c2bca504fdc4231dee2fe7c322d85ff2427853226b401635da3475834d3da96",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "stability-soak",
+      "category": "Engine engineering",
+      "revision": "R138 laboratory",
+      "title": "A 394-second native stability and memory trial",
+      "initiative": "Codex",
+      "state": "native-measured",
+      "finding": "The separate D3D9 fixture ran 394.08 seconds with 80 windows, normal exit and no critical errors. Peak working set was 97.2 MiB and peak private memory was 142.5 MiB. Private memory later stabilised around 139.5 MiB. Some Texture None and NULL references produced warnings.",
+      "limits": "Extended run is one fixture and one renderer. Short OpenGL runs opened and exited normally.",
+      "assets": [],
+      "related": [
+        "runtime-performance",
+        "revision-integrity"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "Runs/SoakD3D9/Metrics.json",
+          "role": "retained local evidence",
+          "sha256": "6356485778fcdeb5a4509b29eaa017b8fb766d0c3fbb283f1ae03bc71e368008"
+        },
+        {
+          "label": "Runs/SoakD3D9/Memory.csv",
+          "role": "retained local evidence",
+          "sha256": "8b22f9ca0c5a27448b7aa51fe84a41771a72ef3d303aac91c65ea108c6527d70"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/stability-soak/",
+      "nativeVisualEvidence": {
+        "role": "Rendering study visual evidence",
+        "sourceSha256": "361257c65248e6ee8f064286f855263375548debb045262325c03b7c90e399e8",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "revision-integrity",
+      "category": "Engine engineering",
+      "revision": "R136–R138",
+      "title": "Read-only reference builds and integrity gates",
+      "initiative": "Codex",
+      "state": "native-measured",
+      "finding": "The lab loaded exact R137 bytes. Hash checks covered R136, R137, Speel-Parijs and 120 dependency files. Earlier missing Entry.unr was corrected in the isolated runtime, then native opening was repeated.",
+      "limits": "Preserved versions remain separate. The R138 lab is not a replacement play build.",
+      "assets": [],
+      "related": [
+        "stability-soak",
+        "asset-preservation"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "Analyse/Integriteit.json",
+          "role": "retained local evidence",
+          "sha256": "91ac34404d800b72725f08aef15a7c90fd0f99a6725cdc8fcfeae5824c95bb0e"
+        },
+        {
+          "label": "Integrity.json",
+          "role": "retained local evidence",
+          "sha256": "a393c007d3d23e47a25fcffc3e776bd8b9810681d85e54768dc61fba47bc6fbd"
+        },
+        {
+          "label": "Technisch-testlog.md",
+          "role": "retained local evidence",
+          "sha256": "3eefcaeed8df5d94429a86fccc6bfd8c7f6aca1356f21ff06c902982e4073f37"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/revision-integrity/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "361257c65248e6ee8f064286f855263375548debb045262325c03b7c90e399e8",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "asset-preservation",
+      "category": "Reusable assets",
+      "revision": "Post-R138",
+      "title": "A versioned Paris preservation library",
+      "initiative": "Owner and Codex",
+      "state": "documented",
+      "finding": "The private catalogue has 1,118 IDs and 1,123 versions, including 259 tree placements. 748 records include detached static geometry or ordinary bitmap assets. The prior audit indexed 284 unique UNR content hashes.",
+      "limits": "An asset record is not an independent transfer or a rights clearance. Native package and provenance data remain filtered for the public candidate.",
+      "assets": [],
+      "related": [
+        "cross-map-reuse",
+        "revision-integrity"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "catalog.json",
+          "role": "retained local evidence",
+          "sha256": "b76ab07b8ebfb47bcfd04f58ae586e1ad9cba1394b6e0ef65da623c9d0bb99de"
+        },
+        {
+          "label": "revisions.json",
+          "role": "retained local evidence",
+          "sha256": "d9908e42d47fc9b04f2397e303ad158c569ada4dd46d1585b1da92b3c57b21c3"
+        },
+        {
+          "label": "gaps.json",
+          "role": "retained local evidence",
+          "sha256": "9631e8b3a9ba9922809af2aa103eeb31db215d21990e035bfe25023acafa383f"
+        }
+      ],
+      "engineContribution": "Project-specific content-addressed preservation and searchable records.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/asset-preservation/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "5b07c1a3950980f9e0a72e385931f44c44106c1227c90f197ea654ea9dbc1cba",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "cross-map-reuse",
+      "category": "Reusable assets",
+      "revision": "Post-R138",
+      "title": "Three independently transferred art props",
+      "initiative": "Codex",
+      "state": "native-tested",
+      "finding": "Libellule, croissant and Ferrié artwork compiled from original sources and rendered in a separate neutral room on D3D9 and OpenGL. Nonblocking line traces passed and floors hit in controls. Exact map and package hashes bind the tests.",
+      "limits": "No cross-engine validation, mount-clearance certification or stock package distribution is inferred.",
+      "assets": [],
+      "related": [
+        "galle-libellule",
+        "croissant-canvas",
+        "paper-cut-art"
+      ],
+      "originDate": null,
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "validated.json",
+          "role": "retained local evidence",
+          "sha256": "4f3f2e32f00f76901bd17e8a10862f427924113916de9612e2caebc2543d5248"
+        }
+      ],
+      "engineContribution": "Original artwork and vertex models compiled via stock UE1 import and rendering.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/cross-map-reuse/",
+      "nativeVisualEvidence": {
+        "role": "Native source scene or native comparison",
+        "sourceSha256": "da67bb5ae79c5251d9c537bb05dd066b2c7ba966f98f7599fcdb38e15037a4f3",
+        "access": "Locally retained; media rights review."
+      }
+    },
+    {
+      "id": "delegated-orchestration",
+      "category": "AI orchestration",
+      "revision": "December 2026",
+      "title": "Delegated visits, evidence gates and owner steering",
+      "initiative": "Owner, ChatGPT, Codex and Dot",
+      "state": "documented",
+      "finding": "Retained handoffs specify exact revisions, neutral visitor trials, preserving loaders and logs, and stopping at evidence review. One operational consequence was user confusion when multiple branch builds split successful features, followed by a request for a unified play build.",
+      "limits": "Documented handoffs establish repeated orchestration. Claims about unattended duration or hidden system policy require independent evidence.",
+      "assets": [],
+      "related": [
+        "visitor-evidence",
+        "orchestration-boundaries"
+      ],
+      "originDate": "2026-12-05",
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "delegation-evidence.json",
+          "role": "retained local evidence",
+          "sha256": "baf931b2dd1a52f762b30cb70c74438b0875a31147230aac42c3d1450fed791b"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/delegated-orchestration/"
+    },
+    {
+      "id": "orchestration-boundaries",
+      "category": "AI orchestration",
+      "revision": "December 2026",
+      "title": "Reported safety differences and the need for graceful escalation",
+      "initiative": "Owner and assisting systems",
+      "state": "documented-limited",
+      "finding": "The owner requests a record of a Dot refusal, alternative concept, clarification and ending the delegation. Separate primary Dot wording and timestamps from owner account and preserved delegation records. Useful lessons include declaring boundaries early, retaining compatible work and handing blocked steps to a human.",
+      "limits": "Do not infer hidden mechanisms, policy uniformity, legal disapproval or unsupported chronology.",
+      "assets": [],
+      "related": [
+        "stock-adapters",
+        "delegated-orchestration"
+      ],
+      "originDate": "2026-12-05",
+      "originDatePrecision": "Revision sequence retained. Exact first proposal date not asserted.",
+      "evidence": [
+        {
+          "label": "delegation-evidence.json",
+          "role": "retained local evidence",
+          "sha256": "baf931b2dd1a52f762b30cb70c74438b0875a31147230aac42c3d1450fed791b"
+        }
+      ],
+      "engineContribution": "See the finding and its linked evidence for engine use, authored geometry and what was separately verified.",
+      "canonical": "https://agentmapfactory.com/research/paris/discoveries/orchestration-boundaries/"
+    }
+  ]
+}

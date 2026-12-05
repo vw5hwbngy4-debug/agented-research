@@ -1,0 +1,20 @@
+{
+  "id": "paris-gallery",
+  "nativeMap": "TO-ParisAssetGalleryProbe.unr",
+  "provenance": {
+    "engine": "469e",
+    "nativeMapSha256": "a2667c58a77a44db7a9981e84c73c423ca64c1766df73ed396d3d4e5590d8b38",
+    "bspCaptureSha256": "5bcb9187e99f61ff489e4f20e9fd6858b7ee569b1990ca0f65ea0eef74de22f0",
+    "t3dReadbackSha256": "e3bd8ea52b184464e7add9139eea5108262893d0c78c53152169a7cd8ed53f9d",
+    "sourceSlot": "TO340"
+  },
+  "bsp": {
+    "nodes": 20,
+    "surfaces": 17,
+    "zones": 3,
+    "lightmaps": 0,
+    "facesWithVertices": 20,
+    "separateSkyFaces": 6
+  },
+  "unsupportedActors": {}
+}
